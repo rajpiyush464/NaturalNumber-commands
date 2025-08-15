@@ -1,0 +1,37 @@
+ 1.mkdir
+ 2.cd
+ 3.pwd
+ 4.touch
+ 5.vi/vim
+ 6.ls-a
+ -----run the java file -----
+ 7.javac --version
+ 8.java -- version
+ 9.javac file_name.java
+ 10.java file.name
+ --------------------------
+ 11.rm
+ 12.mv
+ 13.chmod (grant permissions")
+ 14.grep (search some text)
+ 15.history
+ 16.zip file.zip  (file to be ziped)
+ 17.ping
+ 18.df (space)
+ 19,du(size allocations)
+ 20.head -2
+ -------------------------
+   GIT COMMAND
+
+  21.git init
+  22.git status
+  23.git add .
+  24.git commit -m "   "
+  25.git log
+  26 git reset 
+  27.git branch (new branch name)
+  28.git checkout
+  29.git remote add origin
+  30 git remote -v
+  31.git push origin master
+  32 git merge breanch
